@@ -98,31 +98,29 @@ export default {
                             </li>
                         </ol>
                     </template>
-                    <h3>Submission Requirements</h3>
-                    <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)
-                    </p>
-                    <p>
-                        Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
-                    </p>
-                    <p>
-                        Have either source audio or clicks/taps in the video. Edited audio only does not count
-                    </p>
-                    <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
-                    </p>
-                    <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
-                    </p>
-                    <p>
-                        Do not use secret routes or bug routes
-                    </p>
-                    <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies
-                    </p>
-                    <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
-                    </p>
+                    <h3>Level & Submission Rules</h3>
+<p>
+    Levels must rely primarily on RNG (Random Triggers) to be mathematically impossible to beat consistently.
+</p>
+<p>
+    Pure spam or non-RNG levels belong on the TPLL or ILL and will not be accepted here.
+</p>
+<p>
+    Every submission must include a public Geometry Dash Level ID so the trigger setup can be verified.
+</p>
+<p>
+    A showcase video (e.g. recorded with Silicate, xdBot, or Noclip) is required to show the gameplay and layout.
+</p>
+<p>
+    Levels must have at least basic decoration or a recognizable theme (no empty default layouts).
+</p>
+<p>
+    Crash triggers, impossible walls, or 0% guaranteed death setups without any theoretical win condition belong on the PILL.
+</p>
+<p>
+    Rankings are decided by the List Team based on mathematical win probability, required TPS/CPS, and trigger complexity.
+</p>
+
                 </div>
             </div>
         </main>
